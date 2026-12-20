@@ -44,11 +44,11 @@ class Dog(Animal):
 
 
 
-#
-# testiminw
-cat = Cat("Miisu")
-dog = Dog("Reks")
-other_cat = Cat("Muri")
 
-cat.cat_sees(dog)
-cat.cat_sees(other_cat)
+# testiminw
+#cat = Cat("Miisu")
+#dog = Dog("Reks")
+#other_cat = Cat("Muri")
+#
+#cat.cat_sees(dog)
+#cat.cat_sees(other_cat)
